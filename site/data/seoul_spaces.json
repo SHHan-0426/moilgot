@@ -16768,7 +16768,7 @@
     "homepage": null,
     "org": "서울에너지공사 목동 테니스장 1면",
     "tier": "B",
-    "status": "접수중",
+    "status": "예약마감",
     "reserve_url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230428115408736358",
     "rcpt_end": "2026-12-20",
     "variants": 1,
