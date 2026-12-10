@@ -15445,6 +15445,41 @@
     "id": "s0453"
   },
   {
+    "name": "[서울청년센터성북] 2층 회의실",
+    "place": "서울청년센터 성북",
+    "category": "실내",
+    "fclty_type": "청년공간",
+    "sigungu": "성북구",
+    "addr": null,
+    "lat": 37.59442429532809,
+    "lng": 127.03548073425982,
+    "fee_kind": "무료",
+    "fee_min": 0,
+    "fee_raw": "무료",
+    "fee_std_hours": null,
+    "fee_over_unit": null,
+    "fee_over": null,
+    "capacity": null,
+    "area": null,
+    "open": "10:00",
+    "close": "21:00",
+    "closed_day": null,
+    "facilities": null,
+    "apply": "온라인 예약",
+    "tel": "02-921-5330",
+    "tel_label": "02-921-5330",
+    "homepage": null,
+    "org": "서울청년센터 성북",
+    "tier": "B",
+    "status": "접수중",
+    "reserve_url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S250529201218374454",
+    "rcpt_end": "2026-12-31",
+    "variants": 4,
+    "source": "서울 공공서비스예약",
+    "checked": null,
+    "id": "s0454"
+  },
+  {
     "name": "[12월 추가접수] 2026년 하반기 잠실지하광장 내 공연공간 대관",
     "place": "잠실지하도상가 버스킹 공연공간",
     "category": "실내",
@@ -15478,7 +15513,7 @@
     "source": "서울 공공서비스예약",
     "checked": null,
     "sigungu_guessed": true,
-    "id": "s0454"
+    "id": "s0455"
   },
   {
     "name": "[마포구]소금나루도서관 맘카페(공유주방) (마포구 여성 전용)",
@@ -15513,7 +15548,7 @@
     "variants": 2,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0455"
+    "id": "s0456"
   },
   {
     "name": "[마포구]합정복지센터 맘카페(공유주방) (마포구 여성 전용)",
@@ -15548,7 +15583,7 @@
     "variants": 2,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0456"
+    "id": "s0457"
   },
   {
     "name": "[마포구]성산1동 주민센터 맘카페(독서, 컴퓨터 공간) (마포구 여성 전용)",
@@ -15583,7 +15618,7 @@
     "variants": 2,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0457"
+    "id": "s0458"
   },
   {
     "name": "[마포구]용강동복합청사 맘카페(공유주방) (마포구 여성 전용)",
@@ -15616,41 +15651,6 @@
     "reserve_url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S250729134445327533",
     "rcpt_end": "2026-12-31",
     "variants": 2,
-    "source": "서울 공공서비스예약",
-    "checked": null,
-    "id": "s0458"
-  },
-  {
-    "name": "[서울청년센터성북] 2층 회의실",
-    "place": "서울청년센터 성북",
-    "category": "실내",
-    "fclty_type": "청년공간",
-    "sigungu": "성북구",
-    "addr": null,
-    "lat": 37.59442429532809,
-    "lng": 127.03548073425982,
-    "fee_kind": "무료",
-    "fee_min": 0,
-    "fee_raw": "무료",
-    "fee_std_hours": null,
-    "fee_over_unit": null,
-    "fee_over": null,
-    "capacity": null,
-    "area": null,
-    "open": "10:00",
-    "close": "21:00",
-    "closed_day": null,
-    "facilities": null,
-    "apply": "온라인 예약",
-    "tel": "02-921-5330",
-    "tel_label": "02-921-5330",
-    "homepage": null,
-    "org": "서울청년센터 성북",
-    "tier": "B",
-    "status": "접수중",
-    "reserve_url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S250529201218374454",
-    "rcpt_end": "2026-12-31",
-    "variants": 4,
     "source": "서울 공공서비스예약",
     "checked": null,
     "id": "s0459"
@@ -15867,7 +15867,7 @@
     "id": "s0465"
   },
   {
-    "name": "[수시대관 평일]미디어창작실",
+    "name": "[수시대관 평일]모둠연습실1",
     "place": "서울숲 생활문화센터",
     "category": "실내",
     "fclty_type": "다목적실",
@@ -15894,7 +15894,7 @@
     "org": "서울숲 생활문화센터",
     "tier": "B",
     "status": "접수중",
-    "reserve_url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260811093014923267",
+    "reserve_url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260508170539798720",
     "rcpt_end": "2026-12-30",
     "variants": 24,
     "source": "서울 공공서비스예약",
@@ -16287,41 +16287,6 @@
     "id": "s0477"
   },
   {
-    "name": "건드리지마세요건드리지말아주세요",
-    "place": "테스트>어린이테스트",
-    "category": "체육",
-    "fclty_type": "테니스장",
-    "sigungu": "강서구",
-    "addr": null,
-    "lat": 37.57053590358663,
-    "lng": 126.83437044556236,
-    "fee_kind": "무료",
-    "fee_min": 0,
-    "fee_raw": "무료",
-    "fee_std_hours": null,
-    "fee_over_unit": null,
-    "fee_over": null,
-    "capacity": null,
-    "area": null,
-    "open": "09:00",
-    "close": "18:00",
-    "closed_day": null,
-    "facilities": null,
-    "apply": "온라인 예약",
-    "tel": null,
-    "tel_label": null,
-    "homepage": null,
-    "org": "테스트>어린이테스트",
-    "tier": "B",
-    "status": "접수종료",
-    "reserve_url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261112170329684477",
-    "rcpt_end": "2026-12-04",
-    "variants": 1,
-    "source": "서울 공공서비스예약",
-    "checked": null,
-    "id": "s0478"
-  },
-  {
     "name": "응봉산 인공암벽 등반시설",
     "place": "응봉산 인공암벽 등반시설",
     "category": "기타",
@@ -16354,7 +16319,7 @@
     "variants": 1,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0479"
+    "id": "s0478"
   },
   {
     "name": "동작구 노들나루공원 축구장",
@@ -16389,7 +16354,7 @@
     "variants": 1,
     "source": "표준데이터 + 서울 공공서비스예약",
     "checked": null,
-    "id": "s0480"
+    "id": "s0479"
   },
   {
     "name": "탄천센터 테니스장 1면 조명쪽 (일원1,개포3동 주민 전용 시설)",
@@ -16424,7 +16389,7 @@
     "variants": 2,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0481"
+    "id": "s0480"
   },
   {
     "name": "서남센터 축구장",
@@ -16459,7 +16424,7 @@
     "variants": 1,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0482"
+    "id": "s0481"
   },
   {
     "name": "에코파크 족구장 1면",
@@ -16494,7 +16459,7 @@
     "variants": 2,
     "source": "표준데이터 + 서울 공공서비스예약",
     "checked": null,
-    "id": "s0483"
+    "id": "s0482"
   },
   {
     "name": "마루공원 테니스장 1면",
@@ -16529,7 +16494,7 @@
     "variants": 3,
     "source": "표준데이터 + 서울 공공서비스예약",
     "checked": null,
-    "id": "s0484"
+    "id": "s0483"
   },
   {
     "name": "탄천센터 운동장",
@@ -16564,7 +16529,7 @@
     "variants": 1,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0485"
+    "id": "s0484"
   },
   {
     "name": "다목적구장-평일(서울숲, 이용기간 2026. 1. 1~12. 31)",
@@ -16599,7 +16564,7 @@
     "variants": 5,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0486"
+    "id": "s0485"
   },
   {
     "name": "서울숲 배드민턴장2(피클볼, 족구 등) - 시범운영",
@@ -16634,7 +16599,7 @@
     "variants": 1,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0487"
+    "id": "s0486"
   },
   {
     "name": "2026년 풋살경기장(한남역 방향)-이촌한강공원",
@@ -16669,7 +16634,7 @@
     "variants": 2,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0488"
+    "id": "s0487"
   },
   {
     "name": "2026년 풋살경기장-난지한강공원",
@@ -16704,7 +16669,7 @@
     "variants": 2,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0489"
+    "id": "s0488"
   },
   {
     "name": "서울에너지공사 목동 테니스장 1면 (공휴일) 08:00~18:00",
@@ -16739,7 +16704,7 @@
     "variants": 1,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0490"
+    "id": "s0489"
   },
   {
     "name": "서울에너지공사 목동 테니스장 2면 (공휴일) 08:00~18:00",
@@ -16774,7 +16739,7 @@
     "variants": 1,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0491"
+    "id": "s0490"
   },
   {
     "name": "동작테니스장 공지",
@@ -16809,7 +16774,7 @@
     "variants": 1,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0492"
+    "id": "s0491"
   },
   {
     "name": "12월 오금공원 다목적경기장 정구장 예약(송파구민 우선 예약 서비스)",
@@ -16844,7 +16809,7 @@
     "variants": 3,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0493"
+    "id": "s0492"
   },
   {
     "name": "2026년 중랑물재생센터 풋살장(추첨제)",
@@ -16879,7 +16844,7 @@
     "variants": 2,
     "source": "표준데이터 + 서울 공공서비스예약",
     "checked": null,
-    "id": "s0494"
+    "id": "s0493"
   },
   {
     "name": "한국외대 인조잔디 축구장",
@@ -16914,7 +16879,7 @@
     "variants": 1,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0495"
+    "id": "s0494"
   },
   {
     "name": "금천 한내 파크골프장",
@@ -16949,7 +16914,7 @@
     "variants": 1,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0496"
+    "id": "s0495"
   },
   {
     "name": "(구로구민 우선접수)구로스마트라운지 스크린파크골프체험",
@@ -16978,13 +16943,13 @@
     "homepage": null,
     "org": "구로스마트라운지",
     "tier": "B",
-    "status": "접수중",
+    "status": "예약마감",
     "reserve_url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261116100813630761",
     "rcpt_end": "2026-12-31",
     "variants": 1,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0497"
+    "id": "s0496"
   },
   {
     "name": "2026 서울디지털동행플라자 은평센터 파크골프",
@@ -17019,7 +16984,7 @@
     "variants": 1,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0498"
+    "id": "s0497"
   },
   {
     "name": "서울디지털동행플라자 도봉센터 스크린 파크골프",
@@ -17054,7 +17019,7 @@
     "variants": 1,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0499"
+    "id": "s0498"
   },
   {
     "name": "서울디지털동행플라자 영등포센터 스크린 파크골프",
@@ -17089,7 +17054,7 @@
     "variants": 1,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0500"
+    "id": "s0499"
   },
   {
     "name": "서울디지털동행플라자 동대문센터 스크린 파크골프",
@@ -17124,7 +17089,7 @@
     "variants": 1,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0501"
+    "id": "s0500"
   },
   {
     "name": "서울디지털동행플라자 강동센터 스크린 파크골프",
@@ -17159,7 +17124,7 @@
     "variants": 1,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0502"
+    "id": "s0501"
   },
   {
     "name": "광장동 다목적구장(풋살장) 대관",
@@ -17191,10 +17156,10 @@
     "status": "접수중",
     "reserve_url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260930172347001339",
     "rcpt_end": "2026-12-26",
-    "variants": 1,
+    "variants": 2,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0503"
+    "id": "s0502"
   },
   {
     "name": "풋살경기장A(구일역하부)",
@@ -17229,10 +17194,10 @@
     "variants": 2,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0504"
+    "id": "s0503"
   },
   {
-    "name": "사당동 스크린파크골프장 / 시범운영(12.15~12.20)",
+    "name": "사당동 스크린파크골프장 / 시범운영(12.22~12.27)",
     "place": "사당동 스크린파크골프장",
     "category": "체육",
     "fclty_type": "파크골프장",
@@ -17258,12 +17223,12 @@
     "homepage": null,
     "org": "사당동 스크린파크골프장",
     "tier": "B",
-    "status": "예약마감",
-    "reserve_url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261201194541683338",
-    "rcpt_end": "2026-12-20",
-    "variants": 1,
+    "status": "안내중",
+    "reserve_url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261209125216719214",
+    "rcpt_end": "2026-12-27",
+    "variants": 2,
     "source": "서울 공공서비스예약",
     "checked": null,
-    "id": "s0505"
+    "id": "s0504"
   }
 ]
