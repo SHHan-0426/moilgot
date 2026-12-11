@@ -16908,7 +16908,7 @@
     "homepage": null,
     "org": "한내 파크골프장",
     "tier": "B",
-    "status": "예약마감",
+    "status": "접수종료",
     "reserve_url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260629103708387263",
     "rcpt_end": "2026-12-10",
     "variants": 1,
