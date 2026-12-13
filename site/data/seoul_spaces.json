@@ -17013,7 +17013,7 @@
     "homepage": null,
     "org": "서울디지털동행플라자 도봉센터",
     "tier": "B",
-    "status": "예약마감",
+    "status": "접수중",
     "reserve_url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260520140134270175",
     "rcpt_end": "2026-12-31",
     "variants": 1,
